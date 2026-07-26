@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/MusicExperiments.AvaloniaUIDemo/MusicExperiments.AvaloniaUIDemo.csproj" />
+  <Project Path="src/MusicExperiments.ConsoleDemo/MusicExperiments.ConsoleDemo.csproj" />
+  <Project Path="src/MusicExperiments.Synthesizers/MusicExperiments.Synthesizers.csproj" />
+</Solution>

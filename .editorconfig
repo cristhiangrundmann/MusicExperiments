@@ -1,0 +1,65 @@
+root = true
+
+[*]
+
+indent_size = 4
+indent_style = space
+insert_final_newline = true
+
+[*.cs]
+
+# CA1508: Avoid dead conditional code
+dotnet_code_quality.CA1508.interprocedural_analysis_kind = None
+dotnet_code_quality.CA1508.max_interprocedural_method_call_chain = 2
+dotnet_code_quality.CA1508.max_interprocedural_lambda_or_local_function_call_chain = 1
+dotnet_code_quality.CA1508.points_to_analysis_kind = None
+dotnet_code_quality.CA1508.copy_analysis = false
+
+[*.cs]
+
+# this. qualification
+dotnet_style_qualification_for_field = true
+dotnet_style_qualification_for_property = true
+dotnet_style_qualification_for_method = true
+dotnet_style_qualification_for_event = true
+
+# SA0001: XML comment analysis is disabled due to project configuration
+dotnet_diagnostic.SA0001.severity = none
+
+# IDE0009: Member access should be qualified.
+dotnet_diagnostic.IDE0009.severity = warning
+
+# IDE0290: Use primary constructor
+dotnet_diagnostic.IDE0290.severity = none
+
+# CA1515: Consider making public types internal
+dotnet_diagnostic.CA1515.severity = none
+
+# CA1822: Mark members as static
+dotnet_diagnostic.CA1822.severity = suggestion
+
+# IDE0005: Using directive is unnecessary.
+dotnet_diagnostic.IDE0005.severity = warning
+
+[*.g.*]
+
+generated_code = true
+
+[*.{xml, axaml, xaml}]
+
+indent_size = 2
+
+
+[*.{csproj}]
+
+indent_size = 2
+
+
+[*.Build.{props,targets}]
+
+indent_size = 2
+
+
+[*.json]
+
+indent_size = 2

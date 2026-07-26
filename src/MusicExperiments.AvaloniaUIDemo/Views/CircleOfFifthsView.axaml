@@ -1,0 +1,14 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:MusicExperiments.AvaloniaUIDemo.ViewModels"
+             xmlns:v="using:MusicExperiments.AvaloniaUIDemo.Views"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:DataType="vm:CircleOfFifthsViewModel"
+             x:Class="MusicExperiments.AvaloniaUIDemo.Views.CircleOfFifthsView">
+    <StackPanel>
+        <ToggleButton IsChecked="{Binding CircleRemap}">White keys as circle of fifths progression</ToggleButton>
+        <TextBox Text="{Binding CircleTransposition}" UseFloatingPlaceholder="True" PlaceholderText="Circle of fifths transposition"/>
+    </StackPanel>
+</UserControl>
